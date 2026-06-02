@@ -1,0 +1,1 @@
+as principais funções são say para mostrar e rcb para receber/inserir
